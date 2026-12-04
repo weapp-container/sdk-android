@@ -55,8 +55,8 @@
         "repository": "weapp-container/sdk-android",
         "path": "PUBLIC-RELEASE.md"
       },
-      "reviewedChineseSummary": "公开预览发行 0.1.0-preview.7.1",
-      "reviewedChineseSha256": "976e3e7cd0399040015ebf641fe8de35e688213feb2fe450c4578a7456868ca2",
+      "reviewedChineseSummary": "公开预览发行 0.1.0-preview.7.2",
+      "reviewedChineseSha256": "9fb9abed5c2c84cc5854d34c5ab9cb2693d820eddfab2dba7eda3da86aeeda06",
       "legacyHeadingIds": []
     },
     {
@@ -68,8 +68,8 @@
         "repository": "weapp-container/sdk-android",
         "path": "README.md"
       },
-      "reviewedChineseSummary": "普通用户使用公开 Maven Central 发行物，维护者源码构建与历史归档已明确分开",
-      "reviewedChineseSha256": "a60652519465b5755ac39fef544f0033dee543735a31c3dfb6ac194fd725c148",
+      "reviewedChineseSummary": "普通用户使用公开核心预览归档，维护者源码构建与版本锁已明确分开",
+      "reviewedChineseSha256": "4b5df7079756e5ed44701a85790b52cfafeea04fe6d639ac014a59ceaaef030d",
       "legacyHeadingIds": []
     },
     {

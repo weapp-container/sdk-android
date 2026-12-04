@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "sdkVersion": "0.1.0-preview.7.1",
-  "sourceFilesSha256": "7e86f14a3bf906e638fd6059c504ec102b7e3c923b87220ce5080494369e7923",
-  "review": "Make reference consumer message timeouts API 26-compatible, cancel timers on completion, clean up pending waits on Activity destruction, and verify foreground transitions and Echo request matching in instrumentation.",
+  "sdkVersion": "0.1.0-preview.7.2",
+  "sourceFilesSha256": "2a94d3c1e0cc613a8895adc58843e14e28ff14421ad9901313a6f5f781bbc1c2",
+  "review": "Pin the public preview 7.2 runtime release",
   "scope": "Current reviewed SDK wrapper source bytes only; this inventory is not build, artifact, device or parity acceptance evidence.",
   "historicalOrigin": {
     "path": "ORIGIN.json",
@@ -107,26 +107,26 @@
     },
     {
       "path": "PUBLIC-RELEASE.en.md",
-      "sha256": "f4c3c8adf7cbb038bc0053dd15c354387514e3b9224e5d73746360283ea06510",
+      "sha256": "250c30ef6110454d762345e318b196dc9797d877c2eaa6a8f5505bb22f034a86",
       "size": 3525,
       "mode": "100644"
     },
     {
       "path": "PUBLIC-RELEASE.md",
-      "sha256": "976e3e7cd0399040015ebf641fe8de35e688213feb2fe450c4578a7456868ca2",
+      "sha256": "9fb9abed5c2c84cc5854d34c5ab9cb2693d820eddfab2dba7eda3da86aeeda06",
       "size": 3213,
       "mode": "100644"
     },
     {
       "path": "README.en.md",
-      "sha256": "5467078583b12cd303663e638ffb67696de900e92165a683edd3283f55296e7e",
-      "size": 16102,
+      "sha256": "b7f57eaa937c5b05876de76fc82fa973708643aaf42ac15cd04bba3130b063ca",
+      "size": 15025,
       "mode": "100644"
     },
     {
       "path": "README.md",
-      "sha256": "15cddffe8dc088243b0cf8c858ad8333a6e70725296a30b7dab434014636ea1d",
-      "size": 13743,
+      "sha256": "4b5df7079756e5ed44701a85790b52cfafeea04fe6d639ac014a59ceaaef030d",
+      "size": 12989,
       "mode": "100644"
     },
     {
@@ -155,7 +155,7 @@
     },
     {
       "path": "consumer/build.gradle.kts",
-      "sha256": "49798aa64ccf4c0f5ac267c38460d6b97c5bb36b5a4a21e81d1d8e843f15cab8",
+      "sha256": "7990c4dd6a20cca00274f2517637c7aba10bc19d0eb83d12f5453e33070afca8",
       "size": 1077,
       "mode": "100644"
     },
@@ -215,8 +215,8 @@
     },
     {
       "path": "documentation.json",
-      "sha256": "812902eb42562500664aaeb4c36944b04b43951c41863610f4793523a34cf629",
-      "size": 5449,
+      "sha256": "b301d459655567a7ba3a7d68750cd0a540bc6e8347cc73eb42724877cb6b27a8",
+      "size": 5509,
       "mode": "100644"
     },
     {
@@ -269,7 +269,7 @@
     },
     {
       "path": "library/build.gradle.kts",
-      "sha256": "8a9364ec5fb5ccade3bcd8736db2a367d3db8cff79b721ba985f353310f699eb",
+      "sha256": "53d12c10cc79298cd361b2d75fda8b606e91fb7bf8b8fe6c6fd7aae4b01d4dd4",
       "size": 5152,
       "mode": "100644"
     },
@@ -437,7 +437,7 @@
     },
     {
       "path": "library/src/main/java/com/sonofmagic/weapp/container/sdk/WeappContainerSession.kt",
-      "sha256": "1bc53cc0702be11de67191206afddabd39cdb2f987f82e0e237d89f5da1847b1",
+      "sha256": "bcc91b294277c253c63363bce3087fdabbba8bca5893f1e7eb76ca142aff8c26",
       "size": 52303,
       "mode": "100644"
     },
@@ -467,7 +467,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "e6e874f8bd7c27f7d27349389ad8c6b315885d7a6a61a83d1cdbf0918fd42370",
+      "sha256": "27538d8715fb791641a6f85a30d47574d3779b59538569da950525e713d15b5b",
       "size": 726,
       "mode": "100644"
     },
@@ -480,6 +480,12 @@
     {
       "path": "runtime-artifacts.0.1.0-preview.7.1.lock.json",
       "sha256": "9545f9922a1f9658d1ff724d78296f1434f3b20475ac9fd1afdfbaf7addb3e93",
+      "size": 3377,
+      "mode": "100644"
+    },
+    {
+      "path": "runtime-artifacts.0.1.0-preview.7.2.lock.json",
+      "sha256": "a18d56e418cd775ae2a9f8de91849f0ee48743bab93f34ef38f918cdcd9b3e3a",
       "size": 3377,
       "mode": "100644"
     },
@@ -521,7 +527,7 @@
     },
     {
       "path": "test/central-receipt.test.mjs",
-      "sha256": "bae01e7de0229accd138fdeb287db198a23f5135b0fc3a6fa9271e8e58d5c6fd",
+      "sha256": "1d8c9e712a6dcee739e6ac88d152149f957d85939ce0f96244ec1512a3d82daf",
       "size": 2282,
       "mode": "100644"
     },
@@ -563,7 +569,7 @@
     },
     {
       "path": "test/public-release.test.mjs",
-      "sha256": "1638828a0e0250fe76d61dc4723b45b12d70345af1e9d27efb37c61d9a2b3d6a",
+      "sha256": "1a249847315aa71407440532d63e43fe6327f6fe904378528657569164c8cbcb",
       "size": 3187,
       "mode": "100644"
     },
@@ -671,7 +677,7 @@
     },
     {
       "path": "tools/native-input.mjs",
-      "sha256": "b367aacbbc21989c91e07f68536cc45cf14b92b6f48a14e4e70ac5d77fc623a2",
+      "sha256": "30364c9d9aeb62de2f6bfc97c485b6bf02dfaf04d08e25bc063af5d45b9ef8d9",
       "size": 12573,
       "mode": "100644"
     },
@@ -713,7 +719,7 @@
     },
     {
       "path": "tools/runtime-artifacts.mjs",
-      "sha256": "78855428f39a8ccac151f5c6e7ff1f89791ce39ebf3b242546167b7ee10e37df",
+      "sha256": "1c9d4c423648a6a7530648071dca0f4c2061f4753ba5c5894bee1ae55c9d8b44",
       "size": 21000,
       "mode": "100644"
     },

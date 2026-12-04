@@ -5,13 +5,13 @@
 <a id="公开发行候选preview7"></a>
 ## Public distribution candidate: preview.7
 
-`0.1.0-preview.7.1` is published to Maven Central and can be installed with the coordinate below. It remains a prerelease, with no stable version available. Source, package publication, compilation and device acceptance are recorded separately in the [SDK release status](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.en.md).
+`0.1.0-preview.7.2` is published to Maven Central and can be installed with the coordinate below. It remains a prerelease, with no stable version available. Source, package publication, compilation and device acceptance are recorded separately in the [SDK release status](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.en.md).
 
-Version `0.1.0-preview.7.1` requires Android API 26+, arm64-v8a / x86_64 and Java 17. Resolve the public coordinate from Maven Central:
+Version `0.1.0-preview.7.2` requires Android API 26+, arm64-v8a / x86_64 and Java 17. Resolve the public coordinate from Maven Central:
 
 ```kotlin
 repositories { google(); mavenCentral() }
-dependencies { implementation("io.github.weapp-container:weapp-container-android:0.1.0-preview.7.1") }
+dependencies { implementation("io.github.weapp-container:weapp-container-android:0.1.0-preview.7.2") }
 ```
 
 The AAR includes JNI bindings, both runtime ABIs and dependency licenses. Application installation requires no Node.js, Rust or private repository access. Java/Kotlin namespaces remain `com.sonofmagic.weapp.container.sdk`.
@@ -20,7 +20,7 @@ The AAR includes JNI bindings, both runtime ABIs and dependency licenses. Applic
 
 Embed mini-program pages within Android applications. The SDK provides Kotlin session management, native `TextureView`, host message channel, and local persistence, using QuickJS to execute JavaScript and Skia GLES to render pages.
 
-Reviewed source example version: **0.1.0-preview.7.1**. The SDK wrapper source is licensed under [Apache-2.0](LICENSE); runtime source is provided in the main repository under Apache-2.0. This repository contains the SDK wrapper source code, while the runtime library is built or installed separately.
+Reviewed source example version: **0.1.0-preview.7.2**. The SDK wrapper source is licensed under [Apache-2.0](LICENSE); runtime source is provided in the main repository under Apache-2.0. This repository contains the SDK wrapper source code, while the runtime library is built or installed separately.
 
 <a id="从当前源码开始"></a>
 ## Maintainer source builds
@@ -81,7 +81,7 @@ android {
     }
 }
 dependencies {
-    implementation("io.github.weapp-container:weapp-container-android:0.1.0-preview.7.1")
+    implementation("io.github.weapp-container:weapp-container-android:0.1.0-preview.7.2")
 }
 ```
 
@@ -209,7 +209,7 @@ Use an authorized offline archive:
 node tools/prepare-runtime.mjs --artifact-dir /absolute/runtime-archives
 ```
 
-The tool validates **0.1.0-preview.7.1**, ABI 1, architecture, size, and SHA-256 against the [current public lock](runtime-artifacts.0.1.0-preview.7.1.lock.json), and installs it into `.runtime/install/native` and `.runtime/install/licenses`. Installation fails if the archive is missing, download permissions are unavailable, or validation does not pass; existing installations are preserved during failure. The pin in the lock file does not imply that the runtime is publicly downloadable.
+The tool validates **0.1.0-preview.7.2**, ABI 1, architecture, size, and SHA-256 against the [current public lock](runtime-artifacts.0.1.0-preview.7.2.lock.json), and installs it into `.runtime/install/native` and `.runtime/install/licenses`. The archives are anonymously downloadable from the core prerelease. The installer still verifies their sizes, SHA-256 values, and license files, preserving an existing installation if validation fails.
 
 Custom archive manifests use `--manifest /absolute/reviewed-lock.json`. On slow networks, download timeouts can be adjusted via `WEAPP_CONTAINER_RUNTIME_TIMEOUT_MS`, ranging from `1` to `3600000` milliseconds, with a default of 15 minutes.
 
@@ -219,4 +219,4 @@ After archive installation, a packaged layer can be built from an independent SD
 node tools/build.mjs --native-root .runtime/install/native --licenses-root .runtime/install/licenses --pack /absolute/verified-portable-pack
 ```
 
-Source candidate `0.1.0-preview.7.1` is prepared for core runtime draft automation. Public downloads and immutable locks still refer to `0.1.0-preview.7.1`; this source update does not publish a new SDK package.
+Source candidate `0.1.0-preview.7.2` is prepared for core runtime draft automation. Public downloads and immutable locks still refer to `0.1.0-preview.7.2`; this source update does not publish a new SDK package.
