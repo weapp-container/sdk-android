@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "sdkVersion": "0.1.0-preview.7.2",
-  "sourceFilesSha256": "2a94d3c1e0cc613a8895adc58843e14e28ff14421ad9901313a6f5f781bbc1c2",
-  "review": "Pin the public preview 7.2 runtime release",
+  "sourceFilesSha256": "f82c2fb646067840ae4e7ef7cc8d44a79a90a8a13321b27da52282a7c2a489d9",
+  "review": "Publish verified Android drafts by release ID",
   "scope": "Current reviewed SDK wrapper source bytes only; this inventory is not build, artifact, device or parity acceptance evidence.",
   "historicalOrigin": {
     "path": "ORIGIN.json",
@@ -569,8 +569,8 @@
     },
     {
       "path": "test/public-release.test.mjs",
-      "sha256": "1a249847315aa71407440532d63e43fe6327f6fe904378528657569164c8cbcb",
-      "size": 3187,
+      "sha256": "250fe9ed582ce19e7f4a433bf610f309b6cb710684f8eff23d0812852a2fd3ee",
+      "size": 4979,
       "mode": "100644"
     },
     {
@@ -701,8 +701,8 @@
     },
     {
       "path": "tools/public-release.mjs",
-      "sha256": "0f5ad6dfb0823b80ba2b3859e25fbe793c7b4f55fb1e48a4eb43a2af078304d3",
-      "size": 7843,
+      "sha256": "163a0ae2b840f7ca099c3a7810d5a22f66c9505735752ea64a9a11481a68dbaf",
+      "size": 8526,
       "mode": "100644"
     },
     {
