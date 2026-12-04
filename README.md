@@ -5,13 +5,13 @@
 <a id="public-distribution-candidate-preview7"></a>
 ## 公开发行候选：preview.7
 
-`0.1.0-preview.7.1` 已发布到 Maven Central，可按下方坐标安装。当前仍是预览版，没有稳定版。源码、包发布、编译和设备验收状态分别记录，详见[SDK 发行状态](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.md)。
+`0.1.0-preview.7.2` 已发布到 Maven Central，可按下方坐标安装。当前仍是预览版，没有稳定版。源码、包发布、编译和设备验收状态分别记录，详见[SDK 发行状态](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.md)。
 
-版本 `0.1.0-preview.7.1`；Android API 26+，arm64-v8a / x86_64；Java 17。配置 Maven Central 后直接依赖公开坐标：
+版本 `0.1.0-preview.7.2`；Android API 26+，arm64-v8a / x86_64；Java 17。配置 Maven Central 后直接依赖公开坐标：
 
 ```kotlin
 repositories { google(); mavenCentral() }
-dependencies { implementation("io.github.weapp-container:weapp-container-android:0.1.0-preview.7.1") }
+dependencies { implementation("io.github.weapp-container:weapp-container-android:0.1.0-preview.7.2") }
 ```
 
 AAR 包含 JNI 接入层、两种 ABI 的运行库和第三方许可。普通应用安装无需 Node.js、Rust 或私有仓库授权；Java/Kotlin 包名保持 `com.sonofmagic.weapp.container.sdk`。
@@ -20,7 +20,7 @@ AAR 包含 JNI 接入层、两种 ABI 的运行库和第三方许可。普通应
 
 在 Android 应用中嵌入小程序页面。SDK 提供 Kotlin 会话、原生 `TextureView`、宿主消息通道和本地持久化，使用 QuickJS 执行 JavaScript、Skia GLES 渲染页面。
 
-已复核源码示例版本：**0.1.0-preview.7.1**。SDK 封装源码采用 [Apache-2.0](LICENSE)；运行时源码在主仓库按 Apache-2.0 提供。本仓库包含 SDK 包装层源码，运行库单独构建或安装。
+已复核源码示例版本：**0.1.0-preview.7.2**。SDK 封装源码采用 [Apache-2.0](LICENSE)；运行时源码在主仓库按 Apache-2.0 提供。本仓库包含 SDK 包装层源码，运行库单独构建或安装。
 
 <a id="start-from-source-code"></a>
 ## 维护者源码构建
@@ -81,7 +81,7 @@ android {
     }
 }
 dependencies {
-    implementation("io.github.weapp-container:weapp-container-android:0.1.0-preview.7.1")
+    implementation("io.github.weapp-container:weapp-container-android:0.1.0-preview.7.2")
 }
 ```
 
@@ -210,7 +210,7 @@ node tools/prepare-runtime.mjs
 node tools/prepare-runtime.mjs --artifact-dir /absolute/runtime-archives
 ```
 
-工具按 [当前公开锁](runtime-artifacts.0.1.0-preview.7.1.lock.json) 校验 **0.1.0-preview.7.1**、ABI 1、架构、大小和 SHA-256，安装到 `.runtime/install/native` 和 `.runtime/install/licenses`。缺少归档、无下载权限或校验不符时会失败；已有安装在失败时保留。锁文件中的 pin 不代表运行库可公开下载。
+工具按 [当前公开锁](runtime-artifacts.0.1.0-preview.7.2.lock.json) 校验 **0.1.0-preview.7.2**、ABI 1、架构、大小和 SHA-256，安装到 `.runtime/install/native` 和 `.runtime/install/licenses`。缺少归档、无下载权限或校验不符时会失败；已有安装在失败时保留。锁文件中的 pin 不代表运行库可公开下载。
 
 自定义归档清单使用 `--manifest /absolute/reviewed-lock.json`。慢速网络可通过 `WEAPP_CONTAINER_RUNTIME_TIMEOUT_MS` 调整下载超时，范围为 `1`–`3600000` 毫秒，默认 15 分钟。
 
@@ -221,4 +221,4 @@ node tools/prepare-runtime.mjs --artifact-dir /absolute/runtime-archives
 node tools/build.mjs --native-root .runtime/install/native --licenses-root .runtime/install/licenses --pack /absolute/verified-portable-pack
 ```
 
-源码候选版 `0.1.0-preview.7.1` 用于核心运行库草稿自动化。公开下载及不可变锁仍指向 `0.1.0-preview.7.1`；本次源码更新不代表新 SDK 包已发布。
+源码候选版 `0.1.0-preview.7.2` 用于核心运行库草稿自动化。公开下载及不可变锁仍指向 `0.1.0-preview.7.2`；本次源码更新不代表新 SDK 包已发布。
