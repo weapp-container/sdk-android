@@ -43,3 +43,32 @@ test('release metadata rejects duplicate assets and invalid hashes', t => {
   assert.throws(() => writeRelease(f.root, f.out, 'weapp-container/sdk-desktop', [entry, entry]), /duplicate/);
   assert.throws(() => writeRelease(f.root, f.out, 'weapp-container/sdk-desktop', [{ ...entry, sha256: '0' }]), /unverified/);
 });
+test('publication verifies and publishes a retained draft by ID', async t => {
+  const f = fixture(t);
+  const release = writeRelease(f.root, f.out, 'weapp-container/sdk-android', [assetEntry(f.out, 'sdk.tar.gz')]);
+  writeFileSync(join(f.out, 'SHA256SUMS'), 'fixture checksums\n');
+  const files = [...release.assets, assetEntry(f.out, 'release.json'), assetEntry(f.out, 'SHA256SUMS')];
+  const calls = [];
+  const draft = {
+    id: 123,
+    draft: true,
+    prerelease: true,
+    tag_name: release.tag,
+    target_commitish: release.sourceCommit,
+    assets: files.map(file => ({ name: file.fileName, size: file.size, state: 'uploaded', digest: `sha256:${file.sha256}` })),
+  };
+  const invoke = (command, args) => {
+    calls.push(args);
+    if (args[0] === 'api' && args[1] === '--paginate') return JSON.stringify([[]]);
+    if (args[0] === 'api' && args[1].includes('/git/ref/tags/')) throw Error('gh failed: Not Found (HTTP 404)');
+    if (args[0] === 'api' && args[1] === 'repos/weapp-container/sdk-android/releases' && args.includes('POST')) return JSON.stringify({ id: 123 });
+    if (args[0] === 'release' && args[1] === 'upload') return '';
+    if (args[0] === 'api' && args[1].endsWith('/releases/123') && args.includes('PATCH')) return JSON.stringify({ ...draft, draft: false });
+    if (args[0] === 'api' && args[1].endsWith('/releases/123')) return JSON.stringify(draft);
+    throw Error(`Unexpected invocation: ${command} ${args.join(' ')}`);
+  };
+  const result = await publishRelease(f.root, f.manifest, true, invoke);
+  assert.equal(result.status, 'published');
+  assert.ok(calls.some(args => args[0] === 'api' && args[1].endsWith('/releases/123') && args.includes('PATCH')));
+  assert.ok(!calls.some(args => args[0] === 'api' && args[1].includes('/releases/tags/')));
+});
