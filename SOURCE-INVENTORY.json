@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "sdkVersion": "0.1.0-preview.7.2",
-  "sourceFilesSha256": "f82c2fb646067840ae4e7ef7cc8d44a79a90a8a13321b27da52282a7c2a489d9",
-  "review": "Publish verified Android drafts by release ID",
+  "sdkVersion": "0.1.0",
+  "sourceFilesSha256": "168f50d39eaa962dd38c104afc7b13022832f305097bc5a0a17e6fd58156ef50",
+  "review": "Coordinate stable wrapper metadata with the 0.1.0 native runtime candidate",
   "scope": "Current reviewed SDK wrapper source bytes only; this inventory is not build, artifact, device or parity acceptance evidence.",
   "historicalOrigin": {
     "path": "ORIGIN.json",
@@ -269,8 +269,8 @@
     },
     {
       "path": "library/build.gradle.kts",
-      "sha256": "53d12c10cc79298cd361b2d75fda8b606e91fb7bf8b8fe6c6fd7aae4b01d4dd4",
-      "size": 5152,
+      "sha256": "c4f2df00c2e4a71ebaed62c03515b53b949bd2ef3b06e37d0e06231c8c3f06e1",
+      "size": 5140,
       "mode": "100644"
     },
     {
@@ -437,8 +437,8 @@
     },
     {
       "path": "library/src/main/java/com/sonofmagic/weapp/container/sdk/WeappContainerSession.kt",
-      "sha256": "bcc91b294277c253c63363bce3087fdabbba8bca5893f1e7eb76ca142aff8c26",
-      "size": 52303,
+      "sha256": "82841495148699774f05bfd17d46c478cf92196834850f1f408364e246cbbeee",
+      "size": 52291,
       "mode": "100644"
     },
     {
@@ -467,8 +467,8 @@
     },
     {
       "path": "package.json",
-      "sha256": "27538d8715fb791641a6f85a30d47574d3779b59538569da950525e713d15b5b",
-      "size": 726,
+      "sha256": "01a0ceafdb93fd1d7727841b12d2bca814a099548ee1d9e3d24215e2fcb7df79",
+      "size": 714,
       "mode": "100644"
     },
     {
@@ -677,8 +677,8 @@
     },
     {
       "path": "tools/native-input.mjs",
-      "sha256": "30364c9d9aeb62de2f6bfc97c485b6bf02dfaf04d08e25bc063af5d45b9ef8d9",
-      "size": 12573,
+      "sha256": "e2b59f9ba8d18c3fa99f8b305c65b44badd3c40e7573c66e658a65148823e0c1",
+      "size": 12549,
       "mode": "100644"
     },
     {
